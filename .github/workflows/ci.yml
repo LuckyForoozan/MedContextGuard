@@ -16,7 +16,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install test dependencies
-        run: pip install pytest numpy pandas "mcp<2"
+        run: pip install pytest numpy pandas "mcp<2" sentence-transformers
 
       - name: Syntax check
         run: python -m compileall -q app.py src
