@@ -5,7 +5,9 @@
 Streamlit App
 
 **Live demo**: https://medcontextguard-main.streamlit.app/
+
 (Research demo, not medical advice. All patients are synthetic (Synthea). The system has had no clinical validation.)
+
 
 ## What it does
 1. Collects context for a medical question from five sources: patient history, two MCP drug servers, PubMed abstracts and clinical trials.
@@ -14,8 +16,10 @@ Streamlit App
 4. Resolves them with a policy (recency wins, source priority, or escalate to a clinician) and scores the quality of the final context.
 5. Sends the clean context to the LLM and compares its answers with and without this guard layer.
 
+
 ## Architecture
 <img width="1746" height="1408" alt="architecture" src="https://github.com/user-attachments/assets/65d00399-5d22-45e6-9ffe-f225c6ce2dc4" />
+
 
 ## Technologies Used
 
