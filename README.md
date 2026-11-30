@@ -2,9 +2,7 @@
 
 **Cross-source context conflict detection and resolution for LLM pipelines in healthcare.**
 
-Streamlit App
-
-**Live demo**: https://medcontextguard-main.streamlit.app/
+Streamlit App >> **Live demo**: https://medcontextguard-main.streamlit.app/
 
 (Research demo, not medical advice. All patients are synthetic (Synthea). The system has had no clinical validation.)
 
