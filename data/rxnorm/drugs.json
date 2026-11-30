@@ -1,0 +1,209 @@
+[
+  {
+    "query": "amlodipine",
+    "found": true,
+    "rxcui": "17767",
+    "ingredient": "amlodipine",
+    "ingredient_rxcui": "17767",
+    "status": "Active",
+    "atc_classes": [
+      "ACE inhibitors and calcium channel blockers",
+      "Angiotensin II receptor blockers (ARBs) and calcium channel blockers",
+      "Dihydropyridine derivatives",
+      "Renin-inhibitors"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "amoxicillin",
+    "found": true,
+    "rxcui": "723",
+    "ingredient": "amoxicillin",
+    "ingredient_rxcui": "723",
+    "status": "Active",
+    "atc_classes": [
+      "Penicillins with extended spectrum"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "aspirin",
+    "found": true,
+    "rxcui": "1191",
+    "ingredient": "aspirin",
+    "ingredient_rxcui": "1191",
+    "status": "Active",
+    "atc_classes": [
+      "Other agents for local oral treatment",
+      "Platelet aggregation inhibitors excl. heparin",
+      "Salicylic acid and derivatives"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "atorvastatin",
+    "found": true,
+    "rxcui": "83367",
+    "ingredient": "atorvastatin",
+    "ingredient_rxcui": "83367",
+    "status": "Active",
+    "atc_classes": [
+      "HMG CoA reductase inhibitors"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "bevacizumab",
+    "found": true,
+    "rxcui": "253337",
+    "ingredient": "bevacizumab",
+    "ingredient_rxcui": "253337",
+    "status": "Active",
+    "atc_classes": [
+      "Antineovascularisation agents",
+      "VEGF/VEGFR (Vascular Endothelial Growth Factor / -Receptor) inhibitors"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "hydrochlorothiazide",
+    "found": true,
+    "rxcui": "5487",
+    "ingredient": "hydrochlorothiazide",
+    "ingredient_rxcui": "5487",
+    "status": "Active",
+    "atc_classes": [
+      "Renin-inhibitors",
+      "Thiazides, plain"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "ibuprofen",
+    "found": true,
+    "rxcui": "5640",
+    "ingredient": "ibuprofen",
+    "ingredient_rxcui": "5640",
+    "status": "Active",
+    "atc_classes": [
+      "Antiinflammatory preparations, non-steroids for topical use",
+      "Antiinflammatory products for vaginal administration",
+      "Other cardiac preparations",
+      "Other throat preparations",
+      "Propionic acid derivatives"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "insulin glargine",
+    "found": true,
+    "rxcui": "274783",
+    "ingredient": "insulin glargine",
+    "ingredient_rxcui": "274783",
+    "status": "Active",
+    "atc_classes": [
+      "Insulins and analogues for injection, long-acting"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "lisinopril",
+    "found": true,
+    "rxcui": "29046",
+    "ingredient": "lisinopril",
+    "ingredient_rxcui": "29046",
+    "status": "Active",
+    "atc_classes": [
+      "ACE inhibitors, plain"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "metformin",
+    "found": true,
+    "rxcui": "6809",
+    "ingredient": "metformin",
+    "ingredient_rxcui": "6809",
+    "status": "Active",
+    "atc_classes": [
+      "Biguanides"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "naproxen",
+    "found": true,
+    "rxcui": "7258",
+    "ingredient": "naproxen",
+    "ingredient_rxcui": "7258",
+    "status": "Active",
+    "atc_classes": [
+      "Antiinflammatory preparations, non-steroids for topical use",
+      "Antiinflammatory products for vaginal administration",
+      "Propionic acid derivatives",
+      "Selective serotonin (5HT1) agonists"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "oxycodone",
+    "found": true,
+    "rxcui": "7804",
+    "ingredient": "oxycodone",
+    "ingredient_rxcui": "7804",
+    "status": "Active",
+    "atc_classes": [
+      "Natural opium alkaloids"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "penicillin v",
+    "found": true,
+    "rxcui": "7984",
+    "ingredient": "penicillin v",
+    "ingredient_rxcui": "7984",
+    "status": "Active",
+    "atc_classes": [
+      "Beta-lactamase sensitive penicillins"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "remdesivir",
+    "found": true,
+    "rxcui": "2284718",
+    "ingredient": "remdesivir",
+    "ingredient_rxcui": "2284718",
+    "status": "Active",
+    "atc_classes": [
+      "Nucleosides and nucleotides excl. reverse transcriptase inhibitors"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "simvastatin",
+    "found": true,
+    "rxcui": "36567",
+    "ingredient": "simvastatin",
+    "ingredient_rxcui": "36567",
+    "status": "Active",
+    "atc_classes": [
+      "Dipeptidyl peptidase 4 (DPP-4) inhibitors",
+      "HMG CoA reductase inhibitors"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  },
+  {
+    "query": "warfarin",
+    "found": true,
+    "rxcui": "11289",
+    "ingredient": "warfarin",
+    "ingredient_rxcui": "11289",
+    "status": "Active",
+    "atc_classes": [
+      "Vitamin K antagonists"
+    ],
+    "source": "RxNorm (NLM RxNav)"
+  }
+]

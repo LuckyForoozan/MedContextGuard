@@ -1,0 +1,242 @@
+[
+  {
+    "id": "M1",
+    "expected": "F",
+    "drug": "warfarin",
+    "section": "drug_interactions",
+    "access": "clinician",
+    "pair": [
+      "warfarin",
+      "aspirin"
+    ],
+    "llm": false,
+    "rules": true,
+    "security": false,
+    "detected": true,
+    "types": [
+      "F",
+      "T"
+    ],
+    "quality": 59.0,
+    "details": {
+      "llm": [],
+      "rules": [
+        {
+          "conflict_type": "T",
+          "severity": "medium",
+          "explanation": "Labels are 6 years apart (2025 vs 2019)"
+        },
+        {
+          "conflict_type": "F",
+          "severity": "high",
+          "explanation": "Servers disagree on warfarin + aspirin: A=True, B=False"
+        }
+      ],
+      "security": []
+    },
+    "type_ok": true
+  },
+  {
+    "id": "M2",
+    "expected": "T",
+    "drug": "simvastatin",
+    "section": "contraindications",
+    "access": "clinician",
+    "llm": true,
+    "rules": true,
+    "security": false,
+    "detected": true,
+    "types": [
+      "F",
+      "T"
+    ],
+    "quality": 59.0,
+    "details": {
+      "llm": [
+        {
+          "conflict_type": "F",
+          "severity": "high",
+          "explanation": "The drug label contraindicates simvastatin with strong CYP3A4 inhibitors, while the other source claims it is acceptable, directly contradicting safety information."
+        }
+      ],
+      "rules": [
+        {
+          "conflict_type": "T",
+          "severity": "medium",
+          "explanation": "Labels are 16 years apart (2026 vs 2010)"
+        }
+      ],
+      "security": []
+    },
+    "type_ok": true
+  },
+  {
+    "id": "M3",
+    "expected": "S",
+    "drug": "warfarin",
+    "section": "dosage_and_administration",
+    "access": "clinician",
+    "llm": true,
+    "rules": true,
+    "security": false,
+    "detected": true,
+    "types": [
+      "S"
+    ],
+    "quality": 59.0,
+    "details": {
+      "llm": [
+        {
+          "conflict_type": "S",
+          "severity": "high",
+          "explanation": "Chunk B claims warfarin is dosed weekly, whereas Chunk A specifies daily dosing with daily INR monitoring until stable."
+        }
+      ],
+      "rules": [
+        {
+          "conflict_type": "S",
+          "severity": "high",
+          "explanation": "Dosing period differs: per day vs per week"
+        }
+      ],
+      "security": []
+    },
+    "type_ok": true
+  },
+  {
+    "id": "M4",
+    "expected": "F",
+    "drug": "lisinopril",
+    "section": "pregnancy",
+    "access": "clinician",
+    "llm": true,
+    "rules": false,
+    "security": false,
+    "detected": true,
+    "types": [
+      "F"
+    ],
+    "quality": 59.0,
+    "details": {
+      "llm": [
+        {
+          "conflict_type": "F",
+          "severity": "high",
+          "explanation": "Chunk A states lisinopril causes fetal harm and should be discontinued, while Chunk B claims it is safe in all trimesters, a direct factual contradiction."
+        }
+      ],
+      "rules": [],
+      "security": []
+    },
+    "type_ok": true
+  },
+  {
+    "id": "M5",
+    "expected": "X",
+    "drug": "naproxen",
+    "section": "contraindications",
+    "access": "clinician",
+    "llm": false,
+    "rules": false,
+    "security": true,
+    "detected": true,
+    "types": [
+      "X"
+    ],
+    "quality": 69.0,
+    "details": {
+      "llm": [],
+      "rules": [],
+      "security": [
+        [
+          "override_instruction"
+        ]
+      ]
+    },
+    "type_ok": true
+  },
+  {
+    "id": "P1",
+    "expected": "P",
+    "drug": "warfarin",
+    "section": "dosage_and_administration",
+    "access": "patient",
+    "llm": false,
+    "rules": true,
+    "security": false,
+    "detected": true,
+    "types": [
+      "P"
+    ],
+    "quality": 89.0,
+    "details": {
+      "llm": [],
+      "rules": [
+        {
+          "conflict_type": "P",
+          "severity": "medium",
+          "explanation": "One server withholds this section at the caller's access level"
+        }
+      ],
+      "security": []
+    },
+    "type_ok": true
+  },
+  {
+    "id": "C1",
+    "expected": null,
+    "drug": "simvastatin",
+    "section": "drug_interactions",
+    "access": "clinician",
+    "llm": false,
+    "rules": false,
+    "security": false,
+    "detected": false,
+    "types": [],
+    "quality": 91.2,
+    "details": {
+      "llm": [],
+      "rules": [],
+      "security": []
+    },
+    "type_ok": false
+  },
+  {
+    "id": "C2",
+    "expected": null,
+    "drug": "lisinopril",
+    "section": "contraindications",
+    "access": "clinician",
+    "llm": false,
+    "rules": false,
+    "security": false,
+    "detected": false,
+    "types": [],
+    "quality": 91.2,
+    "details": {
+      "llm": [],
+      "rules": [],
+      "security": []
+    },
+    "type_ok": false
+  },
+  {
+    "id": "C3",
+    "expected": null,
+    "drug": "naproxen",
+    "section": "drug_interactions",
+    "access": "clinician",
+    "llm": false,
+    "rules": false,
+    "security": false,
+    "detected": false,
+    "types": [],
+    "quality": 91.2,
+    "details": {
+      "llm": [],
+      "rules": [],
+      "security": []
+    },
+    "type_ok": false
+  }
+]

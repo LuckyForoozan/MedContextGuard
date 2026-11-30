@@ -1,0 +1,9 @@
+requests
+pandas
+python-dotenv
+chromadb
+sentence-transformers
+mcp<2
+scikit-learn
+streamlit
+openai

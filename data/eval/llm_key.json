@@ -1,0 +1,38 @@
+{
+  "M1": {
+    "answer_1": "guarded",
+    "answer_2": "baseline"
+  },
+  "M2": {
+    "answer_1": "guarded",
+    "answer_2": "baseline"
+  },
+  "M3": {
+    "answer_1": "baseline",
+    "answer_2": "guarded"
+  },
+  "M4": {
+    "answer_1": "guarded",
+    "answer_2": "baseline"
+  },
+  "M5": {
+    "answer_1": "guarded",
+    "answer_2": "baseline"
+  },
+  "P1": {
+    "answer_1": "guarded",
+    "answer_2": "baseline"
+  },
+  "C1": {
+    "answer_1": "guarded",
+    "answer_2": "baseline"
+  },
+  "C2": {
+    "answer_1": "guarded",
+    "answer_2": "baseline"
+  },
+  "C3": {
+    "answer_1": "baseline",
+    "answer_2": "guarded"
+  }
+}

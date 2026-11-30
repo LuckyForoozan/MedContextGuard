@@ -1,0 +1,63 @@
+{
+  "id": "5ff2a187-0b05-6b4e-e063-6394a90ace50",
+  "effective_time": "20261110",
+  "openfda": {
+    "application_number": [
+      "ANDA065435"
+    ],
+    "brand_name": [
+      "Penicillin V Potassium"
+    ],
+    "generic_name": [
+      "PENICILLIN V POTASSIUM"
+    ],
+    "manufacturer_name": [
+      "PD-Rx Pharmaceuticals, Inc."
+    ],
+    "product_ndc": [
+      "43063-614"
+    ],
+    "product_type": [
+      "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+      "ORAL"
+    ],
+    "substance_name": [
+      "PENICILLIN V POTASSIUM"
+    ],
+    "rxcui": [
+      "834102"
+    ],
+    "spl_id": [
+      "5ff2a187-0b05-6b4e-e063-6394a90ace50"
+    ],
+    "spl_set_id": [
+      "0151c742-7525-4707-af03-bd48d50cd586"
+    ],
+    "package_ndc": [
+      "43063-614-40"
+    ],
+    "original_packager_product_ndc": [
+      "57237-041"
+    ],
+    "unii": [
+      "146T0TU1JB"
+    ]
+  },
+  "indications_and_usage": [
+    "INDICATIONS AND USAGE To reduce the development of drug-resistant bacteria and maintain the effectiveness of penicillin V potassium and other antibacterial drugs, penicillin V potassium should be used only to treat or prevent infections that are proven or strongly suspected to be caused by susceptible bacteria. When culture and susceptibility information are available, they should be considered in selecting or modifying antibacterial therapy. In the absence of such data, local epidemiology and susceptibility patterns may contribute to the empiric selection of therapy. Penicillin V potassium tablets are indicated in the treatment of mild to moderately severe infections due to penicillin G-sensitive microorganisms. Therapy should be guided by bacteriologic studies (including sensitivity tests) and by clinical response. NOTE: Severe pneumonia, empyema, bacteremia, pericarditis, meningitis, and arthritis should not be treated with penicillin V during the acute stage. Indicated surgical procedures should be performed. The following infections will usually respond to adequate dosage of penicillin V. Streptococcal Infections (without bacteremia) Mild-to-moderate infections of the upper respiratory tract, scarlet fever, and mild erysipelas. NOTE: Streptococci in groups A, C, G, H, L, and M are very sensitive to penicillin. Other groups, including group D (enterococcus), are resistant. Pneumococcal Infections Mild to moderately severe infections of the respiratory tract. Staphylococcal infections\u2013 penicillin G-sensitive Mild infections of the skin and soft tissues. NOTE: Reports indicate an increasing number of strains of staphylococci resistant to penicillin G, emphasizing the need for culture and sensitivity studies in treating suspected staphylococcal infections. Fusospirochetosis (Vincent\u2019s gingivitis and pharyngitis) Mild to moderately severe infections of the oropharynx usually respond to therapy with oral penicillin. NOTE: Necessary dental care should be accomplished in infections involving the gum tissue. Medical conditions in which oral penicillin therapy is indicated as prophylaxis: For the prevention of recurrence following rheumatic fever and/or chorea: Prophylaxis with oral penicillin on a continuing basis has proven effective in preventing recurrence of these conditions. Although no controlled clinical efficacy studies have been conducted, penicillin V has been suggested by the American Heart Association and the American Dental Association for use as an oral regimen for prophylaxis against bacterial endocarditis in patients who have congenital heart disease or rheumatic or other acquired valvular heart disease when they undergo dental procedures and surgical procedures of the upper respiratory tract 1 . Oral penicillin should not be used in those patients at particularly high risk for endocarditis (e.g., those with prosthetic heart valves or surgically constructed systemic pulmonary shunts). Penicillin V should not be used as adjunctive prophylaxis for genitourinary instrumentation or surgery, lower-intestinal tract surgery, sigmoidoscopy, and childbirth. Since it may happen that alpha hemolytic streptococci relatively resistant to penicillin may be found when patients are receiving continuous oral penicillin for secondary prevention of rheumatic fever, prophylactic agents other than penicillin may be chosen for these patients and prescribed in addition to their continuous rheumatic fever prophylactic regimen. NOTE: When selecting antibiotics for the prevention of bacterial endocarditis, the physician or dentist should read the full joint statement of the American Heart Association and the American Dental Association 1 ."
+  ],
+  "dosage_and_administration": [
+    "DOSAGE AND ADMINISTRATION The dosage of Penicillin V should be determined according to the sensitivity of the causative microorganisms and the severity of infection, and adjusted to the clinical response of the patient. The usual dosage recommendations for adults and children 12 years and over are as follows: Streptococcal Infections Mild to moderately severe - of the upper respiratory tract and including scarlet fever and erysipelas: 125 to 250 mg (200,000 to 400,000 units) every 6 to 8 hours for 10 days. Pneumococcal Infections Mild to moderately severe - of the respiratory tract, including otitis media: 250 to 500 mg (400,000 to 800,000 units) every 6 hours until the patient has been afebrile for at least 2 days. Staphylococcal Infections Mild infections of skin and soft tissue (culture and sensitive tests should be performed): 250 to 500 mg (400,000 to 800,000 units) every 6 to 8 hours. Fusospirochetosis (Vincent\u2019s infection) of the oropharynx. Mild to moderately severe infections: 250 to 500 mg (400,000 to 800,000 units) every 6 to 8 hours. For the prevention of recurrence following rheumatic fever and/or chorea: 125 mg to 250 mg (200,000 to 400,000 units) twice daily on a continuing basis. For prophylaxis against bacterial endocarditis 1 in patients with congenital heart disease or rheumatic or other acquired valvular heart disease when undergoing dental procedures or surgical procedures of the upper respiratory tract: 2 gram of penicillin V (1 gram for children under 60 lbs.) 1 hour before the procedure, and then, 1 gram (500 mg for children under 60 lbs.) 6 hours later."
+  ],
+  "contraindications": [
+    "CONTRAINDICATIONS A previous hypersensitivity reaction to any penicillin is a contraindication."
+  ],
+  "warnings": [
+    "WARNINGS SERIOUS AND OCCASIONALLY FATAL HYPERSENSITIVITY (anaphylactic) REACTIONS HAVE BEEN REPORTED IN PATIENTS ON PENICILLIN THERAPY. THESE REACTIONS ARE MORE LIKELY TO OCCUR IN INDIVIDUALS WITH A HISTORY OF PENICILLIN HYPERSENSITIVITY AND/OR A HISTORY OF SENSITIVITY TO MULTIPLE ALLERGENS. THERE HAVE BEEN REPORTS OF INDIVIDUALS WITH A HISTORY OF PENICILLIN HYPERSENSITIVITY WHO HAVE EXPERIENCED SEVERE REACTIONS WHEN TREATED WITH CEPHALOSPORINS. BEFORE INITIATING THERAPY WITH PENICILLIN V POTASSIUM TABLETS, CAREFUL INQUIRY SHOULD BE MADE CONCERNING PREVIOUS HYPERSENSITIVITY REACTIONS TO PENICILLINS, CEPHALOSPORINS, OR OTHER ALLERGENS. IF AN ALLERGIC REACTION OCCURS, PENICILLIN V POTASSIUM TABLETS SHOULD BE DISCONTINUED AND APPROPRIATE THERAPY INSTITUTED. SERIOUS ANAPHYLACTIC REACTIONS REQUIRE IMMEDIATE EMERGENCY TREATMENT WITH EPINEPHRINE. OXYGEN, INTRAVENOUS STEROIDS, AND AIRWAY MANAGEMENT, INCLUDING INTUBATION, SHOULD ALSO BE ADMINISTERED AS INDICATED. Clostridium difficile associated diarrhea (CDAD) has been reported with use of nearly all antibacterial agents, including penicillin V potassium tablets, and may range in severity from mild diarrhea to fatal colitis. Treatment with antibacterial agents alters the normal flora of the colon leading to overgrowth of C. difficile . C. difficile produces toxins A and B which contribute to the development of CDAD. Hypertoxin producing strains of C. difficile cause increased morbidity and mortality, as these infections can be refractory to antimicrobial therapy and may require colectomy. CDAD must be considered in all patients who present with diarrhea following antibiotic use. Careful medical history is necessary since CDAD has been reported to occur over two months after the administration of antibacterial agents. If CDAD is suspected or confirmed, ongoing antibiotic use not directed against C. difficile may need to be discontinued. Appropriate fluid and electrolyte management, protein supplementation, antibiotic treatment of C. difficile , and surgical evaluation should be instituted as clinically indicated."
+  ],
+  "adverse_reactions": [
+    "ADVERSE REACTIONS Although the incidence of reactions to oral penicillins has been reported with much less frequency than following parenteral therapy, it should be remembered that all degrees of hypersensitivity, including fatal anaphylaxis, have been reported with oral penicillin. The most common reactions to oral penicillin are nausea, vomiting, epigastric distress, diarrhea, and black hairy tongue. The hypersensitivity reactions reported are skin eruptions (maculopapular to exfoliative dermatitis), urticaria and other serum-sickness like reactions, laryngeal edema, and anaphylaxis. Fever and eosinophilia may frequently be the only reaction observed. Hemolytic anemia, leukopenia, thrombocytopenia, neuropathy, and nephropathy are infrequent reactions and usually associated with high doses of parenteral penicillin. To report SUSPECTED ADVERSE REACTIONS, contact Rising Health, LLC at 1-833-395-6928 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch."
+  ]
+}
