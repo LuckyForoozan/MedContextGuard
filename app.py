@@ -70,7 +70,7 @@ def read_json(path: Path):
 
 def compact(chunks, per=500):
     """Keep the prompt small enough for free-tier token limits."""
-    limits = {"patient_record": 1, "drug_label": 5, "mcp_b": 2, "pubmed": 3, "clinicaltrials": 1,
+    limits = {"patient_record": 1, "drug_label": 8, "mcp_b": 2, "pubmed": 3, "clinicaltrials": 1,
               "custom": 3, "rxnorm": 0}
     used, out = {}, []
     for c in chunks:
