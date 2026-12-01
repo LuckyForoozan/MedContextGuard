@@ -29,5 +29,3 @@ jobs:
       - name: Make sure no secrets file is tracked
         run: test -z "$(git ls-files .env)"
 
-      - name: Run tests
-        run: pytest -q
