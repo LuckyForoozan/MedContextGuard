@@ -1,4 +1,5 @@
 # MedContextGuard
+![CI](https://github.com/LuckyForoozan/MedContextGuard/actions/workflows/ci.yml/badge.svg)
 
 **Cross-source context conflict detection and resolution for LLM pipelines in healthcare.**
 
