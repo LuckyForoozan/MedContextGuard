@@ -43,3 +43,25 @@ Streamlit App >> **Live demo**: https://medcontextguard-main.streamlit.app/
 ![Config](https://img.shields.io/badge/config-python--dotenv-ECD53F?logo=dotenv&logoColor=black)
 ![Plotting](https://img.shields.io/badge/plotting-Matplotlib-11557C)
 ![HTTP](https://img.shields.io/badge/HTTP-requests-2CA5E0)
+
+## Run with Docker
+
+1. Create a file named `.env` with your own key:
+
+```
+GROQ_API_KEY=your_key_here
+```
+
+2. Pull the image:
+
+```bash
+docker pull ghcr.io/luckyforoozan/medcontextguard:latest
+```
+
+3. Run it:
+
+```bash
+docker run --env-file .env -p 8501:8501 ghcr.io/luckyforoozan/medcontextguard:latest
+```
+
+4. Open http://localhost:8501
