@@ -43,5 +43,7 @@ Streamlit App >> **Live demo**: https://medcontextguard-main.streamlit.app/
 ![Config](https://img.shields.io/badge/config-python--dotenv-ECD53F?logo=dotenv&logoColor=black)
 ![Plotting](https://img.shields.io/badge/plotting-Matplotlib-11557C)
 ![HTTP](https://img.shields.io/badge/HTTP-requests-2CA5E0)
+![ci/cd](https://img.shields.io/badge/ci%2Fcd-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![container](https://img.shields.io/badge/container-Docker%20(GHCR)-2496ED?logo=docker&logoColor=white)
 
 
