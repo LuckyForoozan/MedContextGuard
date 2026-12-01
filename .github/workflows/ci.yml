@@ -16,7 +16,12 @@ jobs:
           python-version: "3.11"
 
       - name: Install test dependencies
-        run: pip install pytest numpy pandas "mcp<2" sentence-transformers openai env: GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: pip install pytest numpy pandas "mcp<2" sentence-transformers openai
+        
+      - name: Run tests  
+        run: pytest -q
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
 
       - name: Syntax check
         run: python -m compileall -q app.py src
